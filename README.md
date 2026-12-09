@@ -76,8 +76,10 @@ These insights empower stakeholders with key business metrics, enabling strategi
 For more details, refer to [docs/requirements.md](docs/requirements.md).
 
 
+
 ## 📂 Repository Structure
-'''
+
+```text
 sql-data-warehouse-project/
 │
 ├── datasets/       # Raw datasets used for the project (CRM and ERP)
@@ -91,7 +93,7 @@ sql-data-warehouse-project/
 ├── LICENSE         # MIT License
 │
 └── README.md       # Project documentation
-'''
+```
 
 
 ## 🛡️ License
